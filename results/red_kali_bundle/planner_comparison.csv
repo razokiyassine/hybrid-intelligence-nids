@@ -1,0 +1,4 @@
+policy,mean_categories,full_coverage_rate
+random,6.46,0.0
+greedy_coverage,10.0,1.0
+q_learning,10.0,1.0

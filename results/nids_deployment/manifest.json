@@ -1,0 +1,37 @@
+{
+  "model": "random_forest",
+  "features": [
+    "PROTOCOL",
+    "L4_DST_PORT",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS"
+  ],
+  "threshold": 0.3232871229247871,
+  "model_sha256": "e6e0901b066b4286ef62e6b341ec8e386a814bc91c2bfce3b47470da52163be6",
+  "selection_sha256": "c75182fcac2cfda45665c2768eee4a83bd436349ffe19888f58e9af2a597dbb0",
+  "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+  "mapping_status": "provisional_not_field_validated",
+  "test_metrics": {
+    "role": "nids",
+    "model": "rf",
+    "selected": true,
+    "threshold": 0.3232871229247871,
+    "accuracy": 0.9997558481547866,
+    "precision_attack": 0.9981005730474536,
+    "recall_attack": 0.9991620741886622,
+    "f1_attack": 0.9986310415358104,
+    "f1_macro": 0.9992485068905138,
+    "roc_auc": 0.99999383450493,
+    "average_precision": 0.9999279692568808,
+    "fpr": 0.0001860523784746,
+    "fnr": 0.0008379258113377,
+    "tn": 317056,
+    "fp": 59,
+    "fn": 26,
+    "tp": 31003,
+    "batch_ms_per_flow": 0.0021586174198032
+  }
+}

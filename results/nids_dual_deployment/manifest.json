@@ -1,0 +1,41 @@
+{
+  "features": [
+    "PROTOCOL",
+    "L4_DST_PORT",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS"
+  ],
+  "base_order": [
+    "rf",
+    "gb",
+    "mlp",
+    "ae"
+  ],
+  "clip": [
+    -20,
+    20
+  ],
+  "thresholds": {
+    "rf": 0.3232871229247871,
+    "stack_hybrid": 0.18478301880439876
+  },
+  "hashes": {
+    "rf.joblib": "e6e0901b066b4286ef62e6b341ec8e386a814bc91c2bfce3b47470da52163be6",
+    "gb.joblib": "1ad8537b6b98ca69afee6653315368ad2bf51be97e26eb9893f8f62e50876dbd",
+    "mlp.pt": "4fdef86468872199f588a5546b5a2e6afcb8d0ba779360d03bfa18006f35dc33",
+    "mlp_preprocess.joblib": "8162daea9302b54c9ef994d65ca885b4e450dfb89c682d787a7f4d1b1d75e476",
+    "ae.pt": "c72e12e078bb4870f423d82478342847d122f9358d8aa6856f95feafa8a02184",
+    "ae_preprocess.joblib": "097f9d94297a607e0588e08578019a3ce127e49b84953f2f0433b7d5b1167374",
+    "stack_hybrid.joblib": "e2f2f7d7480fdd479b3109fe87b30566891179dea594db49ffadb1da6059c7a4"
+  },
+  "original_selection_sha256": "c75182fcac2cfda45665c2768eee4a83bd436349ffe19888f58e9af2a597dbb0",
+  "validation_manifest_sha256": "5902dc94aa719ac4ee605d41eb07c9888af233a608b0acfaefff83060c829bc6",
+  "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+  "policy": "RF selected on validation; full hybrid added later as requested comparator",
+  "hybrid_integrity_note": "MLP and full hybrid hashes first recorded by this addendum",
+  "fit_on_test": false,
+  "thresholds_changed": false
+}

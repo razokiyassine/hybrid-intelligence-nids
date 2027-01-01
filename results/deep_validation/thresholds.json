@@ -1,0 +1,10 @@
+{
+  "mlp": {
+    "threshold": 0.11903005838394165,
+    "selection": "validation_max_f1"
+  },
+  "autoencoder": {
+    "threshold": 0.6038695573806763,
+    "selection": "validation_max_f1"
+  }
+}

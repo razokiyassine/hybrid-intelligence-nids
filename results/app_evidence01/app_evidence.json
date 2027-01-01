@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "case": "HTTP_OK",
+      "source": "Suricata HTTP EVE",
+      "expected_code": 200,
+      "observed_codes": {
+        "200": 12
+      },
+      "matches": true
+    },
+    {
+      "case": "HTTP_MISSING",
+      "source": "Suricata HTTP EVE",
+      "expected_code": 404,
+      "observed_codes": {
+        "404": 1
+      },
+      "matches": true
+    },
+    {
+      "case": "ACCESS_DENIED",
+      "source": "Suricata HTTP EVE",
+      "expected_code": 403,
+      "observed_codes": {
+        "403": 1
+      },
+      "matches": true
+    },
+    {
+      "case": "AUTH_DENIED",
+      "source": "Suricata HTTP EVE",
+      "expected_code": 401,
+      "observed_codes": {
+        "401": 1
+      },
+      "matches": true
+    },
+    {
+      "case": "DNS_OK",
+      "source": "DNS response header in PCAP",
+      "expected_code": 0,
+      "observed_codes": {
+        "0": 1
+      },
+      "matches": true
+    },
+    {
+      "case": "DNS_NX",
+      "source": "DNS response header in PCAP",
+      "expected_code": 3,
+      "observed_codes": {
+        "3": 1
+      },
+      "matches": true
+    }
+  ],
+  "matched": 6,
+  "total": 6,
+  "scope": "Protocol evidence only; no claim of attack or model detection. HTTP mock denial is an application result."
+}

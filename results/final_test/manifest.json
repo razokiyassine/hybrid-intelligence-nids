@@ -1,0 +1,7 @@
+{
+  "selection_sha256": "c75182fcac2cfda45665c2768eee4a83bd436349ffe19888f58e9af2a597dbb0",
+  "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+  "test_rows": 348144,
+  "fit_on_test": false,
+  "thresholds_changed": false
+}

@@ -1,0 +1,23 @@
+{
+  "tcp_flows": 1,
+  "overlapping_windows": 2,
+  "max_distinct_dst_ports": 1,
+  "max_context_score": 0.7732841841310473,
+  "context_threshold": 0.9216896378598662,
+  "session_review": {
+    "rf": false,
+    "stack_hybrid": false,
+    "context_ml": false,
+    "context_policy": false,
+    "rf_plus_context": false,
+    "hybrid_plus_context": false
+  },
+  "corroborated_candidates": {
+    "context": false,
+    "rf_plus_context": false,
+    "hybrid_plus_context": false
+  },
+  "triage_status": "normal",
+  "scope": "authorized laboratory; session review, not compromise proof",
+  "ground_truth": "external scenario labels"
+}

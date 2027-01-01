@@ -1,0 +1,11 @@
+family,train,validation,test
+analysis,646,286,293
+backdoor,3232,145,1253
+benign,1570465,315325,317115
+dos,3193,1524,1227
+exploits,21239,10516,10818
+fuzzers,17456,8796,7367
+generic,6855,3827,5077
+reconnaissance,8259,4202,4551
+shellcode,1397,570,407
+worms,81,38,36

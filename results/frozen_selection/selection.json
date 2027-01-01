@@ -1,0 +1,106 @@
+{
+  "policy": "max validation F1; tie lower FPR; multiclass macro F1; no test tuning",
+  "runs": {
+    "research": {
+      "run_dir": "artifacts/ensemble_full",
+      "features": [
+        "L4_DST_PORT",
+        "PROTOCOL",
+        "L7_PROTO",
+        "IN_BYTES",
+        "OUT_BYTES",
+        "IN_PKTS",
+        "OUT_PKTS",
+        "FLOW_DURATION_MILLISECONDS",
+        "TCP_FLAGS",
+        "CLIENT_TCP_FLAGS",
+        "SERVER_TCP_FLAGS",
+        "DURATION_IN",
+        "DURATION_OUT",
+        "MIN_TTL",
+        "MAX_TTL",
+        "LONGEST_FLOW_PKT",
+        "SHORTEST_FLOW_PKT",
+        "MIN_IP_PKT_LEN",
+        "MAX_IP_PKT_LEN",
+        "SRC_TO_DST_SECOND_BYTES",
+        "DST_TO_SRC_SECOND_BYTES",
+        "RETRANSMITTED_IN_BYTES",
+        "RETRANSMITTED_IN_PKTS",
+        "RETRANSMITTED_OUT_BYTES",
+        "RETRANSMITTED_OUT_PKTS",
+        "SRC_TO_DST_AVG_THROUGHPUT",
+        "DST_TO_SRC_AVG_THROUGHPUT",
+        "NUM_PKTS_UP_TO_128_BYTES",
+        "NUM_PKTS_128_TO_256_BYTES",
+        "NUM_PKTS_256_TO_512_BYTES",
+        "NUM_PKTS_512_TO_1024_BYTES",
+        "NUM_PKTS_1024_TO_1514_BYTES",
+        "TCP_WIN_MAX_IN",
+        "TCP_WIN_MAX_OUT",
+        "ICMP_TYPE",
+        "ICMP_IPV4_TYPE",
+        "DNS_QUERY_TYPE",
+        "DNS_TTL_ANSWER",
+        "FTP_COMMAND_RET_CODE",
+        "SRC_TO_DST_IAT_MIN",
+        "SRC_TO_DST_IAT_MAX",
+        "SRC_TO_DST_IAT_AVG",
+        "SRC_TO_DST_IAT_STDDEV",
+        "DST_TO_SRC_IAT_MIN",
+        "DST_TO_SRC_IAT_MAX",
+        "DST_TO_SRC_IAT_AVG",
+        "DST_TO_SRC_IAT_STDDEV"
+      ],
+      "selection": {
+        "selected_binary": "gb",
+        "stack_comparator": "stack_trees",
+        "selected_multiclass": "rf_enriched"
+      },
+      "thresholds": {
+        "gb": 0.9827434024962908,
+        "stack_trees": 0.42084996113260237
+      },
+      "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+      "hashes": {
+        "binary_metrics.csv": "9e74420ae49e1f9f32abfd073dbeaeb76b7404a4fc7621f618cb5060204946eb",
+        "manifest.json": "551ec22f79eb9a9580ea90cc2aac7206e7a6dff24f230ab156421664f85efc19",
+        "models/gb.joblib": "f657d52a83f92e51bcd18928782f3d4e33cd08d9a9c306eebd430beaede08199",
+        "models/rf.joblib": "66750454ed0f74d4249882fdff5a443cffb2325598bc85ab658895db6380e85e",
+        "models/rf_enriched.joblib": "087b001e0635c24c5dd194a423a358eeab4c63fbf9dad9b837042a1c359d40cd",
+        "models/stack_trees.joblib": "368b592043f96e14d2caf8b2b9d2c0ebf91657e9a7eee40bacd8c24163247dc4",
+        "multiclass_metrics.csv": "2f8fd62986a54c37477fb53f0811279cd99ce5214fab118c13dddc4e60e02eed"
+      }
+    },
+    "nids": {
+      "run_dir": "artifacts/ensemble_nids",
+      "features": [
+        "PROTOCOL",
+        "L4_DST_PORT",
+        "IN_BYTES",
+        "OUT_BYTES",
+        "IN_PKTS",
+        "OUT_PKTS",
+        "FLOW_DURATION_MILLISECONDS"
+      ],
+      "selection": {
+        "selected_binary": "rf",
+        "stack_comparator": "stack_ae_trees"
+      },
+      "thresholds": {
+        "rf": 0.3232871229247871,
+        "stack_ae_trees": 0.20676726145779317
+      },
+      "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+      "hashes": {
+        "binary_metrics.csv": "9f8608c8bed416d51659682d0e7eacc917bc9caf1a33f3782c34323010e662bc",
+        "manifest.json": "5902dc94aa719ac4ee605d41eb07c9888af233a608b0acfaefff83060c829bc6",
+        "models/ae.pt": "c72e12e078bb4870f423d82478342847d122f9358d8aa6856f95feafa8a02184",
+        "models/ae_preprocess.joblib": "097f9d94297a607e0588e08578019a3ce127e49b84953f2f0433b7d5b1167374",
+        "models/gb.joblib": "1ad8537b6b98ca69afee6653315368ad2bf51be97e26eb9893f8f62e50876dbd",
+        "models/rf.joblib": "e6e0901b066b4286ef62e6b341ec8e386a814bc91c2bfce3b47470da52163be6",
+        "models/stack_ae_trees.joblib": "98b2a414739686bd4fd8f88f6a0b30c8f5bec72de6a7c1afecd31bb2f152d493"
+      }
+    }
+  }
+}

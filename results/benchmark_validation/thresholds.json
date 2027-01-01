@@ -1,0 +1,22 @@
+{
+  "always_normal": {
+    "threshold": 0.5,
+    "selection": "fixed_baseline"
+  },
+  "logistic": {
+    "threshold": 0.9616072312408206,
+    "selection": "validation_max_f1"
+  },
+  "decision_tree": {
+    "threshold": 0.9742253944351972,
+    "selection": "validation_max_f1"
+  },
+  "random_forest": {
+    "threshold": 0.7727221930717196,
+    "selection": "validation_max_f1"
+  },
+  "isolation_forest": {
+    "threshold": 0.4916013397992284,
+    "selection": "validation_max_f1"
+  }
+}

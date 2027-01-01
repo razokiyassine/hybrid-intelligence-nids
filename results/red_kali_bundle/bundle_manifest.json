@@ -1,0 +1,10 @@
+{
+  "scope": "offline learned coverage plan and labelled replay; no traffic execution",
+  "hashes": {
+    "policy.json": "176a6af0cb0dc6098fdfee2e23f8dac08b0eada69e66278e5db9208fe48f2eef",
+    "replay_comparison.csv": "aed2bd38438c12a6c2e22a40642e5670aa9555b6ec01791b9496da250d77be96",
+    "planner_comparison.csv": "a8461528ac42d81954743a8575ab13244dc4fe0e55dce51d8ba204d4850c3776",
+    "red_console.py": "637e3df65e4f2b57fe487cfe269a4e2d0e12e8cda9f7ec5a632963bfc39c7cc8"
+  },
+  "source_q_table_sha256": "3836b27c438edb7a28742c8dab7969bdc213de3102a13dba7cf6dd8d155f9e71"
+}

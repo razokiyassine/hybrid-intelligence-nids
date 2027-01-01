@@ -1,0 +1,87 @@
+{
+  "features": [
+    {
+      "PROTOCOL": 6.0,
+      "L4_DST_PORT": 52796.0,
+      "IN_BYTES": 3614.0,
+      "OUT_BYTES": 45396.0,
+      "IN_PKTS": 60.0,
+      "OUT_PKTS": 62.0,
+      "FLOW_DURATION_MILLISECONDS": 23.0
+    },
+    {
+      "PROTOCOL": 6.0,
+      "L4_DST_PORT": 52562.0,
+      "IN_BYTES": 4550.0,
+      "OUT_BYTES": 72372.0,
+      "IN_PKTS": 78.0,
+      "OUT_PKTS": 80.0,
+      "FLOW_DURATION_MILLISECONDS": 63.0
+    },
+    {
+      "PROTOCOL": 6.0,
+      "L4_DST_PORT": 21.0,
+      "IN_BYTES": 9.0,
+      "OUT_BYTES": 193.0,
+      "IN_PKTS": 1.0,
+      "OUT_PKTS": 3.0,
+      "FLOW_DURATION_MILLISECONDS": 3.0
+    },
+    {
+      "PROTOCOL": 6.0,
+      "L4_DST_PORT": 36932.0,
+      "IN_BYTES": 3806.0,
+      "OUT_BYTES": 50996.0,
+      "IN_PKTS": 64.0,
+      "OUT_PKTS": 66.0,
+      "FLOW_DURATION_MILLISECONDS": 68.0
+    },
+    {
+      "PROTOCOL": 6.0,
+      "L4_DST_PORT": 179.0,
+      "IN_BYTES": 656.0,
+      "OUT_BYTES": 336.0,
+      "IN_PKTS": 10.0,
+      "OUT_PKTS": 8.0,
+      "FLOW_DURATION_MILLISECONDS": 638.0
+    },
+    {
+      "PROTOCOL": 6.0,
+      "L4_DST_PORT": 179.0,
+      "IN_BYTES": 592.0,
+      "OUT_BYTES": 256.0,
+      "IN_PKTS": 10.0,
+      "OUT_PKTS": 6.0,
+      "FLOW_DURATION_MILLISECONDS": 492.0
+    },
+    {
+      "PROTOCOL": 17.0,
+      "L4_DST_PORT": 53.0,
+      "IN_BYTES": 114.0,
+      "OUT_BYTES": 0.0,
+      "IN_PKTS": 2.0,
+      "OUT_PKTS": 0.0,
+      "FLOW_DURATION_MILLISECONDS": 0.0
+    },
+    {
+      "PROTOCOL": 159.0,
+      "L4_DST_PORT": 0.0,
+      "IN_BYTES": 200.0,
+      "OUT_BYTES": 0.0,
+      "IN_PKTS": 2.0,
+      "OUT_PKTS": 0.0,
+      "FLOW_DURATION_MILLISECONDS": 0.0
+    }
+  ],
+  "expected_scores": [
+    0.0,
+    0.0,
+    0.0006967419112993995,
+    0.0,
+    0.9999966900375353,
+    1.0,
+    0.9998897603188123,
+    0.9998910477331879
+  ],
+  "source": "public dataset validation, functional parity only"
+}

@@ -1,0 +1,33 @@
+name: aegis-ai-soc
+services:
+  ml: &ml
+    build:
+      context: .
+    working_dir: /app
+    network_mode: none
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      MPLBACKEND: Agg
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    volumes:
+      - ./data:/app/data:ro
+      - ./artifacts:/app/artifacts
+    entrypoint: ["python", "-m", "aegis"]
+    command: ["--help"]
+  deep:
+    <<: *ml
+    build:
+      context: .
+      args:
+        WITH_TORCH: "1"
+        WITH_SHAP: "1"
+  tensorflow:
+    <<: *ml
+    build:
+      context: .
+      args:
+        WITH_TF: "1"

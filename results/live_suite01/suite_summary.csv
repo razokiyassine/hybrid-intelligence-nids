@@ -1,0 +1,9 @@
+case,role,flows,rf_flags,hybrid_flags,raw_suricata_flags,context_status,signatures
+HTTP_OK,benign baseline,12,0,0,12,review_only,"{'SURICATA TCPv4 invalid checksum': 65, 'ET INFO Python SimpleHTTP ServerBanner': 12}"
+HTTP_MISSING,negative control,1,0,0,1,normal,"{'SURICATA TCPv4 invalid checksum': 6, 'ET INFO Python BaseHTTP ServerBanner': 1}"
+ACCESS_DENIED,authorization simulation,1,0,0,1,normal,"{'SURICATA TCPv4 invalid checksum': 5, 'ET INFO Python BaseHTTP ServerBanner': 1}"
+AUTH_DENIED,authentication simulation,1,0,0,1,normal,"{'SURICATA TCPv4 invalid checksum': 5, 'ET INFO Python BaseHTTP ServerBanner': 1}"
+DNS_OK,benign baseline,1,0,0,1,not applicable (UDP),{'SURICATA UDPv4 invalid checksum': 1}
+DNS_NX,negative control,1,0,0,1,not applicable (UDP),{'SURICATA UDPv4 invalid checksum': 1}
+TCP_CLOSED,connectivity control,1,0,0,0,normal,{}
+TCP_RECON,authorized reconnaissance,21,0,0,1,candidate_alert,{'SURICATA TCPv4 invalid checksum': 1}

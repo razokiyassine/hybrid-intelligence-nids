@@ -1,0 +1,210 @@
+{
+  "dataset": "f7546561558c07c5_NFV3DATA-A11964_A11964.zip",
+  "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+  "features": [
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "L7_PROTO",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS",
+    "TCP_FLAGS",
+    "CLIENT_TCP_FLAGS",
+    "SERVER_TCP_FLAGS",
+    "DURATION_IN",
+    "DURATION_OUT",
+    "MIN_TTL",
+    "MAX_TTL",
+    "LONGEST_FLOW_PKT",
+    "SHORTEST_FLOW_PKT",
+    "MIN_IP_PKT_LEN",
+    "MAX_IP_PKT_LEN",
+    "SRC_TO_DST_SECOND_BYTES",
+    "DST_TO_SRC_SECOND_BYTES",
+    "RETRANSMITTED_IN_BYTES",
+    "RETRANSMITTED_IN_PKTS",
+    "RETRANSMITTED_OUT_BYTES",
+    "RETRANSMITTED_OUT_PKTS",
+    "SRC_TO_DST_AVG_THROUGHPUT",
+    "DST_TO_SRC_AVG_THROUGHPUT",
+    "NUM_PKTS_UP_TO_128_BYTES",
+    "NUM_PKTS_128_TO_256_BYTES",
+    "NUM_PKTS_256_TO_512_BYTES",
+    "NUM_PKTS_512_TO_1024_BYTES",
+    "NUM_PKTS_1024_TO_1514_BYTES",
+    "TCP_WIN_MAX_IN",
+    "TCP_WIN_MAX_OUT",
+    "ICMP_TYPE",
+    "ICMP_IPV4_TYPE",
+    "DNS_QUERY_TYPE",
+    "DNS_TTL_ANSWER",
+    "FTP_COMMAND_RET_CODE",
+    "SRC_TO_DST_IAT_MIN",
+    "SRC_TO_DST_IAT_MAX",
+    "SRC_TO_DST_IAT_AVG",
+    "SRC_TO_DST_IAT_STDDEV",
+    "DST_TO_SRC_IAT_MIN",
+    "DST_TO_SRC_IAT_MAX",
+    "DST_TO_SRC_IAT_AVG",
+    "DST_TO_SRC_IAT_STDDEV"
+  ],
+  "feature_set": "full",
+  "seed": 42,
+  "epochs": 12,
+  "base_rows": 500000,
+  "meta_rows": 150000,
+  "validation_rows": 345229,
+  "base_meta_boundary_ms": 1424226286319,
+  "base_meta_shared_groups": 0,
+  "base_family_support": {
+    "benign": 482860,
+    "exploits": 4558,
+    "fuzzers": 4197,
+    "reconnaissance": 2221,
+    "generic": 1878,
+    "backdoor": 1830,
+    "dos": 1122,
+    "shellcode": 782,
+    "analysis": 514,
+    "worms": 38
+  },
+  "meta_family_support": {
+    "benign": 136557,
+    "exploits": 5086,
+    "fuzzers": 3640,
+    "reconnaissance": 1848,
+    "generic": 1611,
+    "dos": 852,
+    "shellcode": 284,
+    "analysis": 61,
+    "backdoor": 42,
+    "worms": 19
+  },
+  "base_pool_rows": 1303748,
+  "meta_pool_rows": 324073,
+  "best_validation_model": "gb",
+  "thresholds": {
+    "rf": 0.7679074918996532,
+    "gb": 0.9827434024962908,
+    "mlp": 0.26365768909454346,
+    "ae": 0.06979560106992722,
+    "hard_vote": 0.5,
+    "soft_vote": 0.5856461817698535,
+    "stack_trees": 0.42084996113260237,
+    "stack_supervised": 0.7782549586834014,
+    "stack_hybrid": 0.6748020068527241,
+    "stack_ae_trees": 0.5433122996560068
+  },
+  "hard_vote_thresholds": {
+    "rf": 0.7750526887819407,
+    "gb": 0.9907747095866731,
+    "mlp": 0.21221938729286194
+  },
+  "soft_vote_weights": [
+    0.3333870443363013,
+    0.33338703972268235,
+    0.33322591594101647
+  ],
+  "soft_vote_models": [
+    "rf",
+    "gb",
+    "mlp"
+  ],
+  "stack_models": {
+    "stack_trees": [
+      "rf",
+      "gb"
+    ],
+    "stack_supervised": [
+      "rf",
+      "gb",
+      "mlp"
+    ],
+    "stack_hybrid": [
+      "rf",
+      "gb",
+      "mlp",
+      "ae"
+    ],
+    "stack_ae_trees": [
+      "rf",
+      "gb",
+      "ae"
+    ]
+  },
+  "dependencies": {
+    "rf": [
+      "rf"
+    ],
+    "gb": [
+      "gb"
+    ],
+    "mlp": [
+      "mlp"
+    ],
+    "ae": [
+      "ae"
+    ],
+    "hard_vote": [
+      "rf",
+      "gb",
+      "mlp"
+    ],
+    "soft_vote": [
+      "rf",
+      "gb",
+      "mlp"
+    ],
+    "stack_trees": [
+      "rf",
+      "gb"
+    ],
+    "stack_supervised": [
+      "rf",
+      "gb",
+      "mlp"
+    ],
+    "stack_hybrid": [
+      "rf",
+      "gb",
+      "mlp",
+      "ae"
+    ],
+    "stack_ae_trees": [
+      "rf",
+      "gb",
+      "ae"
+    ]
+  },
+  "mlp_layers": [
+    47,
+    128,
+    64,
+    1
+  ],
+  "ae_layers": [
+    47,
+    64,
+    16,
+    64,
+    47
+  ],
+  "clip": [
+    -20,
+    20
+  ],
+  "evaluation_split": "validation",
+  "test_used_for_evaluation": false,
+  "threshold_selection": "validation_only_except_fixed_majority",
+  "nids_contract_status": "candidate_only_not_validated_against_live_sensor",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "18.1.0"
+  },
+  "torch_version": "2.8.0+cpu"
+}

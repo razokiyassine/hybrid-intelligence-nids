@@ -1,0 +1,10 @@
+{
+  "hist_gradient": {
+    "threshold": 0.76591880047061,
+    "selection": "validation_max_f1"
+  },
+  "kmeans_distance": {
+    "threshold": 16.605690002441406,
+    "selection": "validation_max_f1"
+  }
+}

@@ -1,0 +1,11 @@
+family,train_candidate,validation_candidate,test_candidate
+benign,1590611,323413,323707
+fuzzers,17599,8830,7387
+exploits,21414,10519,10815
+backdoor,3253,146,1260
+reconnaissance,8304,4222,4548
+generic,9242,5283,5126
+dos,3237,1509,1234
+shellcode,1407,568,406
+analysis,646,286,294
+worms,83,38,37

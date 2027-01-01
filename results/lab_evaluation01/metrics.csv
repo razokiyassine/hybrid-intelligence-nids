@@ -1,0 +1,3 @@
+model,tn,fp,fn,tp,normal_flag_rate,recon_flag_rate,precision_scenario,f1_scenario
+rf,10,0,21,0,0.0,0.0,,0.0
+stack_hybrid,10,0,21,0,0.0,0.0,,0.0

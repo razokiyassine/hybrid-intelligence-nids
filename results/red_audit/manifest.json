@@ -1,0 +1,31 @@
+{
+  "scope": "offline labelled historical flow replay only",
+  "catalog": [
+    "benign",
+    "reconnaissance",
+    "analysis",
+    "backdoor",
+    "dos",
+    "exploits",
+    "fuzzers",
+    "generic",
+    "shellcode",
+    "worms"
+  ],
+  "planned_categories": [
+    "backdoor",
+    "reconnaissance",
+    "benign",
+    "exploits",
+    "fuzzers",
+    "generic",
+    "worms",
+    "dos",
+    "shellcode",
+    "analysis"
+  ],
+  "fallback_categories": [],
+  "reward": "coverage only, no detector feedback",
+  "sample_policy": "up to 100 held-out historical flows per category; not new network captures",
+  "limitations": "Q-learning environment is simulated; greedy is optimal by construction; replay uses the previously accessed test partition and is supplementary."
+}

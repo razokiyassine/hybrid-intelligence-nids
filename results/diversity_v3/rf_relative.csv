@@ -1,0 +1,5 @@
+model,rf_misses,rf_misses_flagged_by_model,model_misses_flagged_by_rf,common_misses,rf_false_alerts_not_flagged_by_model,model_false_alerts_not_flagged_by_rf,common_false_alerts
+gb,25,8,38,17,6,17,34
+mlp,25,5,1885,20,16,1606,24
+ae,25,21,3786,4,3,47119,37
+stack_hybrid,25,2,11,23,4,8,36

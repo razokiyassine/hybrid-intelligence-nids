@@ -1,0 +1,100 @@
+{
+  "scope": "Rejeu des preuves existantes, approbations fictives uniquement",
+  "cases": 8,
+  "candidate_alerts": 1,
+  "review_only": 1,
+  "playbooks_exercised": [
+    "PB01",
+    "PB02"
+  ],
+  "simulated_records": 2,
+  "network_actions": 0,
+  "records": [
+    {
+      "ticket": "AEG-410EE1F6",
+      "timestamp": "2026-12-29T22:19:21.029690+00:00",
+      "case": "HTTP_OK",
+      "priority": "P3",
+      "event_source": "live_suite01/HTTP_OK",
+      "prediction": {
+        "rf_flags": 0,
+        "hybrid_flags": 0,
+        "context_status": "review_only",
+        "candidate": false
+      },
+      "justification": "Score contextuel élevé non corroboré; revue uniquement.",
+      "rl_advice": {
+        "action": "analyser",
+        "state": [
+          1,
+          1,
+          0
+        ],
+        "q_values": [
+          4.259671828835368,
+          6.091896608524931,
+          4.421128296169697
+        ],
+        "scope": "Conseil fondé sur un environnement synthétique, jamais une décision réelle"
+      },
+      "playbook": "PB02",
+      "human_decision": "approved",
+      "analyst": "DEMO_SIMULEE",
+      "human_justification": "Approbation fictive pour démontrer le workflow ; aucune action réelle.",
+      "result": {
+        "mode": "SIMULATION",
+        "actions": [
+          "Ouvrir un ticket d'investigation (simulé)",
+          "Vérifier le contrat de variables et les signatures informatives",
+          "Demander une revue des flux et du contexte (simulé)",
+          "Maintenir la surveillance sans blocage (simulé)"
+        ],
+        "status": "simulated",
+        "network_action": false
+      }
+    },
+    {
+      "ticket": "AEG-5F7EE91A",
+      "timestamp": "2026-12-29T22:19:21.030199+00:00",
+      "case": "TCP_RECON",
+      "priority": "P2",
+      "event_source": "live_suite01/TCP_RECON",
+      "prediction": {
+        "rf_flags": 0,
+        "hybrid_flags": 0,
+        "context_status": "candidate_alert",
+        "candidate": true
+      },
+      "justification": "Alerte candidate par modèle de flux ou corroboration contextuelle; validation humaine requise.",
+      "rl_advice": {
+        "action": "analyser",
+        "state": [
+          2,
+          1,
+          0
+        ],
+        "q_values": [
+          0.48777361271109265,
+          6.46364146352222,
+          4.920037313223365
+        ],
+        "scope": "Conseil fondé sur un environnement synthétique, jamais une décision réelle"
+      },
+      "playbook": "PB01",
+      "human_decision": "approved",
+      "analyst": "DEMO_SIMULEE",
+      "human_justification": "Approbation fictive pour démontrer le workflow ; aucune action réelle.",
+      "result": {
+        "mode": "SIMULATION",
+        "actions": [
+          "Ouvrir un ticket de reconnaissance (simulé)",
+          "Conserver les références PCAP/EVE et les fenêtres contextuelles",
+          "Comparer les scores et la corroboration au seuil",
+          "Escalader pour revue humaine (simulé)"
+        ],
+        "status": "simulated",
+        "network_action": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "dataset": "f7546561558c07c5_NFV3DATA-A11964_A11964.zip",
+  "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+  "features": [
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "L7_PROTO",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS",
+    "TCP_FLAGS",
+    "CLIENT_TCP_FLAGS",
+    "SERVER_TCP_FLAGS",
+    "DURATION_IN",
+    "DURATION_OUT",
+    "MIN_TTL",
+    "MAX_TTL",
+    "LONGEST_FLOW_PKT",
+    "SHORTEST_FLOW_PKT",
+    "MIN_IP_PKT_LEN",
+    "MAX_IP_PKT_LEN",
+    "SRC_TO_DST_SECOND_BYTES",
+    "DST_TO_SRC_SECOND_BYTES",
+    "RETRANSMITTED_IN_BYTES",
+    "RETRANSMITTED_IN_PKTS",
+    "RETRANSMITTED_OUT_BYTES",
+    "RETRANSMITTED_OUT_PKTS",
+    "SRC_TO_DST_AVG_THROUGHPUT",
+    "DST_TO_SRC_AVG_THROUGHPUT",
+    "NUM_PKTS_UP_TO_128_BYTES",
+    "NUM_PKTS_128_TO_256_BYTES",
+    "NUM_PKTS_256_TO_512_BYTES",
+    "NUM_PKTS_512_TO_1024_BYTES",
+    "NUM_PKTS_1024_TO_1514_BYTES",
+    "TCP_WIN_MAX_IN",
+    "TCP_WIN_MAX_OUT",
+    "ICMP_TYPE",
+    "ICMP_IPV4_TYPE",
+    "DNS_QUERY_TYPE",
+    "DNS_TTL_ANSWER",
+    "FTP_COMMAND_RET_CODE",
+    "SRC_TO_DST_IAT_MIN",
+    "SRC_TO_DST_IAT_MAX",
+    "SRC_TO_DST_IAT_AVG",
+    "SRC_TO_DST_IAT_STDDEV",
+    "DST_TO_SRC_IAT_MIN",
+    "DST_TO_SRC_IAT_MAX",
+    "DST_TO_SRC_IAT_AVG",
+    "DST_TO_SRC_IAT_STDDEV"
+  ],
+  "seed": 42,
+  "sample_train_rows": 5000,
+  "sample_validation_rows": 50000,
+  "test_used_for_tuning": false,
+  "experiments": {
+    "regression": {
+      "status": "ok",
+      "train_windows": 623,
+      "validation_windows": 208,
+      "model": {
+        "mae": 17831201.667854544,
+        "mse": 536927785257320.1,
+        "r2": 0.041540640014565144
+      },
+      "persistence_baseline": {
+        "mae": 19430488.0,
+        "mse": 708378150043648.0,
+        "r2": -0.2645120620727539
+      },
+      "inputs": [
+        "previous_bytes",
+        "previous_packets",
+        "previous_flows"
+      ],
+      "coefficients": [
+        -0.08817255202196778,
+        342.03028374909337,
+        -10409.985639740635
+      ],
+      "intercept": 36924211.60738951,
+      "target": "next_window_bytes"
+    },
+    "cv": {
+      "status": "ok",
+      "configurations": 27,
+      "folds": 3,
+      "train_rows": 5000,
+      "best_by_family": [
+        {
+          "model": "decision_tree",
+          "config": "gini;depth=5",
+          "f1_cv_mean": 0.997245179063361
+        },
+        {
+          "model": "random_forest",
+          "config": "gini;n=30",
+          "f1_cv_mean": 0.997245179063361
+        },
+        {
+          "model": "svm_linear",
+          "config": "C=0.1",
+          "f1_cv_mean": 0.9888888888888889
+        },
+        {
+          "model": "svm_poly",
+          "config": "degree=2",
+          "f1_cv_mean": 0.9787479732036184
+        },
+        {
+          "model": "svm_rbf",
+          "config": "C=10;gamma=0.01",
+          "f1_cv_mean": 0.9835779914529915
+        }
+      ]
+    },
+    "clustering": {
+      "sample_rows": 3000,
+      "dbscan_space": "2D PCA exploratory",
+      "noise_is_not_attack": true
+    },
+    "isolation": {
+      "train_normal": 4813,
+      "validation": 50000,
+      "pca_components": 12
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "18.1.0"
+  }
+}

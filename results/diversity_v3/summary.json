@@ -1,0 +1,78 @@
+{
+  "scope": "Frozen models; historical validation only; no adaptation or network operation.",
+  "n": 345229,
+  "attacks": 29904,
+  "thresholds": {
+    "rf": 0.3232871229247871,
+    "gb": 0.564964525550966,
+    "mlp": 0.6396249532699585,
+    "ae": 4.185020225122571e-05,
+    "stack_hybrid": 0.18478301880439876
+  },
+  "metrics": {
+    "rf": {
+      "fp": 40,
+      "fn": 25
+    },
+    "gb": {
+      "fp": 51,
+      "fn": 55
+    },
+    "mlp": {
+      "fp": 1630,
+      "fn": 1905
+    },
+    "ae": {
+      "fp": 47156,
+      "fn": 3790
+    },
+    "stack_hybrid": {
+      "fp": 44,
+      "fn": 34
+    }
+  },
+  "rf_relative": [
+    {
+      "model": "gb",
+      "rf_misses": 25,
+      "rf_misses_flagged_by_model": 8,
+      "model_misses_flagged_by_rf": 38,
+      "common_misses": 17,
+      "rf_false_alerts_not_flagged_by_model": 6,
+      "model_false_alerts_not_flagged_by_rf": 17,
+      "common_false_alerts": 34
+    },
+    {
+      "model": "mlp",
+      "rf_misses": 25,
+      "rf_misses_flagged_by_model": 5,
+      "model_misses_flagged_by_rf": 1885,
+      "common_misses": 20,
+      "rf_false_alerts_not_flagged_by_model": 16,
+      "model_false_alerts_not_flagged_by_rf": 1606,
+      "common_false_alerts": 24
+    },
+    {
+      "model": "ae",
+      "rf_misses": 25,
+      "rf_misses_flagged_by_model": 21,
+      "model_misses_flagged_by_rf": 3786,
+      "common_misses": 4,
+      "rf_false_alerts_not_flagged_by_model": 3,
+      "model_false_alerts_not_flagged_by_rf": 47119,
+      "common_false_alerts": 37
+    },
+    {
+      "model": "stack_hybrid",
+      "rf_misses": 25,
+      "rf_misses_flagged_by_model": 2,
+      "model_misses_flagged_by_rf": 11,
+      "common_misses": 23,
+      "rf_false_alerts_not_flagged_by_model": 4,
+      "model_false_alerts_not_flagged_by_rf": 8,
+      "common_false_alerts": 36
+    }
+  ],
+  "common_misses_all_four": 2,
+  "limitation": "Complementary errors do not imply that a learned ensemble automatically selects the correct model."
+}

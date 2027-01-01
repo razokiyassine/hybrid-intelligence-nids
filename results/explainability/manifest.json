@@ -1,0 +1,102 @@
+{
+  "selection_sha256": "c75182fcac2cfda45665c2768eee4a83bd436349ffe19888f58e9af2a597dbb0",
+  "explanation_split": "validation",
+  "seed": 42,
+  "shap_version": "0.48.0",
+  "results": {
+    "research": {
+      "model": "gb",
+      "sample_rows": 500,
+      "sample_by_label": {
+        "0": 250,
+        "1": 250
+      },
+      "top_features": [
+        "MIN_TTL",
+        "MIN_IP_PKT_LEN",
+        "MAX_TTL",
+        "L4_DST_PORT",
+        "NUM_PKTS_UP_TO_128_BYTES"
+      ],
+      "output_units": "raw log odds",
+      "local_examples": {
+        "TP": {
+          "validation_row": 13,
+          "score": 0.9999780978709093,
+          "threshold": 0.9827434024962908,
+          "truth": 1,
+          "prediction": 1
+        },
+        "TN": {
+          "validation_row": 0,
+          "score": 2.1901710435946335e-05,
+          "threshold": 0.9827434024962908,
+          "truth": 0,
+          "prediction": 0
+        },
+        "FP": {
+          "validation_row": 63963,
+          "score": 0.9999789578741584,
+          "threshold": 0.9827434024962908,
+          "truth": 0,
+          "prediction": 1
+        },
+        "FN": {
+          "validation_row": 39832,
+          "score": 0.06516579486565215,
+          "threshold": 0.9827434024962908,
+          "truth": 1,
+          "prediction": 0
+        }
+      },
+      "stack_comparator": "stack_trees"
+    },
+    "nids": {
+      "model": "rf",
+      "sample_rows": 500,
+      "sample_by_label": {
+        "0": 250,
+        "1": 250
+      },
+      "top_features": [
+        "FLOW_DURATION_MILLISECONDS",
+        "OUT_PKTS",
+        "OUT_BYTES",
+        "IN_PKTS",
+        "L4_DST_PORT"
+      ],
+      "output_units": "class-1 probability",
+      "local_examples": {
+        "TP": {
+          "validation_row": 13,
+          "score": 0.9997775954758359,
+          "threshold": 0.3232871229247871,
+          "truth": 1,
+          "prediction": 1
+        },
+        "TN": {
+          "validation_row": 0,
+          "score": 9.582921676596933e-06,
+          "threshold": 0.3232871229247871,
+          "truth": 0,
+          "prediction": 0
+        },
+        "FP": {
+          "validation_row": 37102,
+          "score": 0.8630838623891973,
+          "threshold": 0.3232871229247871,
+          "truth": 0,
+          "prediction": 1
+        },
+        "FN": {
+          "validation_row": 22350,
+          "score": 0.2681423305671487,
+          "threshold": 0.3232871229247871,
+          "truth": 1,
+          "prediction": 0
+        }
+      },
+      "stack_comparator": "stack_ae_trees"
+    }
+  }
+}

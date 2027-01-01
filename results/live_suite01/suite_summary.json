@@ -1,0 +1,103 @@
+{
+  "cases": [
+    {
+      "case": "HTTP_OK",
+      "role": "benign baseline",
+      "flows": 12,
+      "rf_flags": 0,
+      "hybrid_flags": 0,
+      "raw_suricata_flags": 12,
+      "context_status": "review_only",
+      "signatures": {
+        "SURICATA TCPv4 invalid checksum": 65,
+        "ET INFO Python SimpleHTTP ServerBanner": 12
+      }
+    },
+    {
+      "case": "HTTP_MISSING",
+      "role": "negative control",
+      "flows": 1,
+      "rf_flags": 0,
+      "hybrid_flags": 0,
+      "raw_suricata_flags": 1,
+      "context_status": "normal",
+      "signatures": {
+        "SURICATA TCPv4 invalid checksum": 6,
+        "ET INFO Python BaseHTTP ServerBanner": 1
+      }
+    },
+    {
+      "case": "ACCESS_DENIED",
+      "role": "authorization simulation",
+      "flows": 1,
+      "rf_flags": 0,
+      "hybrid_flags": 0,
+      "raw_suricata_flags": 1,
+      "context_status": "normal",
+      "signatures": {
+        "SURICATA TCPv4 invalid checksum": 5,
+        "ET INFO Python BaseHTTP ServerBanner": 1
+      }
+    },
+    {
+      "case": "AUTH_DENIED",
+      "role": "authentication simulation",
+      "flows": 1,
+      "rf_flags": 0,
+      "hybrid_flags": 0,
+      "raw_suricata_flags": 1,
+      "context_status": "normal",
+      "signatures": {
+        "SURICATA TCPv4 invalid checksum": 5,
+        "ET INFO Python BaseHTTP ServerBanner": 1
+      }
+    },
+    {
+      "case": "DNS_OK",
+      "role": "benign baseline",
+      "flows": 1,
+      "rf_flags": 0,
+      "hybrid_flags": 0,
+      "raw_suricata_flags": 1,
+      "context_status": "not applicable (UDP)",
+      "signatures": {
+        "SURICATA UDPv4 invalid checksum": 1
+      }
+    },
+    {
+      "case": "DNS_NX",
+      "role": "negative control",
+      "flows": 1,
+      "rf_flags": 0,
+      "hybrid_flags": 0,
+      "raw_suricata_flags": 1,
+      "context_status": "not applicable (UDP)",
+      "signatures": {
+        "SURICATA UDPv4 invalid checksum": 1
+      }
+    },
+    {
+      "case": "TCP_CLOSED",
+      "role": "connectivity control",
+      "flows": 1,
+      "rf_flags": 0,
+      "hybrid_flags": 0,
+      "raw_suricata_flags": 0,
+      "context_status": "normal",
+      "signatures": {}
+    },
+    {
+      "case": "TCP_RECON",
+      "role": "authorized reconnaissance",
+      "flows": 21,
+      "rf_flags": 0,
+      "hybrid_flags": 0,
+      "raw_suricata_flags": 1,
+      "context_status": "candidate_alert",
+      "signatures": {
+        "SURICATA TCPv4 invalid checksum": 1
+      }
+    }
+  ],
+  "limitation": "Each case is a separate small lab observation. Mock auth/access refusals are application-layer events, not proved compromise; flow-only models may not distinguish them. Context TCP only."
+}

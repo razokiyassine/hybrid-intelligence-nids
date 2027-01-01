@@ -1,0 +1,22 @@
+{
+  "features": [
+    "flow_count",
+    "distinct_dst_ports",
+    "distinct_src_ports",
+    "dst_port_ratio",
+    "mean_in_pkts",
+    "mean_out_pkts",
+    "short_fraction"
+  ],
+  "window_ms": 10000,
+  "offsets": [
+    0,
+    5000
+  ],
+  "threshold": 0.9216896378598662,
+  "model_sha256": "7f13d0979b5fd622df026c4e87d62e48c1782009aa4cc68f0e59bbc33665fb15",
+  "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+  "training": "TCP windows; benign versus reconnaissance; other families excluded",
+  "rule": "10 distinct destination ports per pair in a 10-second window; explicit post-incident policy",
+  "limitation": "Overlapping windows are dependent; historical test previously accessed for other models; independent lab validation needed."
+}

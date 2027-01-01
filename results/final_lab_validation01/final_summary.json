@@ -1,0 +1,66 @@
+{
+  "sessions": [
+    {
+      "scenario": "normal",
+      "expected_reconnaissance": false,
+      "flows": 12,
+      "rf": false,
+      "stack_hybrid": false,
+      "context_hgb": true,
+      "context_policy": false,
+      "context_corroborated": false,
+      "rf_plus_context": false,
+      "hybrid_plus_context": false,
+      "triage": "review_only",
+      "suricata_raw_flagged_flows": 12,
+      "suricata_signature_events": {
+        "SURICATA TCPv4 invalid checksum": 65,
+        "ET INFO Python SimpleHTTP ServerBanner": 12
+      }
+    },
+    {
+      "scenario": "recon",
+      "expected_reconnaissance": true,
+      "flows": 21,
+      "rf": false,
+      "stack_hybrid": false,
+      "context_hgb": true,
+      "context_policy": true,
+      "context_corroborated": true,
+      "rf_plus_context": true,
+      "hybrid_plus_context": true,
+      "triage": "candidate_alert",
+      "suricata_raw_flagged_flows": 1,
+      "suricata_signature_events": {
+        "SURICATA TCPv4 invalid checksum": 1
+      }
+    }
+  ],
+  "scenario_accuracy_counts": {
+    "rf": {
+      "correct_sessions": 1,
+      "sessions": 2
+    },
+    "stack_hybrid": {
+      "correct_sessions": 1,
+      "sessions": 2
+    },
+    "context_hgb": {
+      "correct_sessions": 1,
+      "sessions": 2
+    },
+    "context_policy": {
+      "correct_sessions": 2,
+      "sessions": 2
+    },
+    "rf_plus_context": {
+      "correct_sessions": 2,
+      "sessions": 2
+    },
+    "hybrid_plus_context": {
+      "correct_sessions": 2,
+      "sessions": 2
+    }
+  },
+  "limitations": "Two new controlled lab sessions, not population metrics; reconnaissance is not compromise. Context model alerts and policy corroboration remain distinguishable; raw Suricata events are not attack ground truth. Offline PCAP processing, no IPS."
+}

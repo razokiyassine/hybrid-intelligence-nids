@@ -1,0 +1,54 @@
+{
+  "source": "f7546561558c07c5_NFV3DATA-A11964_A11964.zip",
+  "source_sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd",
+  "valid_raw_rows": 2365424,
+  "invalid_raw_rows": 0,
+  "candidate_boundary_validation_ms": 1424238133883,
+  "candidate_boundary_test_ms": 1424250497064,
+  "candidate_boundary_validation_utc": "2015-02-18T05:42:13.883000+00:00",
+  "candidate_boundary_test_utc": "2015-02-18T09:08:17.064000+00:00",
+  "raw_candidate_support": {
+    "train_candidate": {
+      "benign": 1590611,
+      "fuzzers": 17599,
+      "exploits": 21414,
+      "backdoor": 3253,
+      "reconnaissance": 8304,
+      "generic": 9242,
+      "dos": 3237,
+      "shellcode": 1407,
+      "analysis": 646,
+      "worms": 83
+    },
+    "validation_candidate": {
+      "benign": 323413,
+      "fuzzers": 8830,
+      "exploits": 10519,
+      "backdoor": 146,
+      "reconnaissance": 4222,
+      "generic": 5283,
+      "dos": 1509,
+      "shellcode": 568,
+      "analysis": 286,
+      "worms": 38
+    },
+    "test_candidate": {
+      "benign": 323707,
+      "fuzzers": 7387,
+      "exploits": 10815,
+      "backdoor": 1260,
+      "reconnaissance": 4548,
+      "generic": 5126,
+      "dos": 1234,
+      "shellcode": 406,
+      "analysis": 294,
+      "worms": 37
+    }
+  },
+  "boundary_overlapping_intervals": {
+    "train_candidate": 0,
+    "validation_candidate": 21,
+    "test_candidate": 33
+  },
+  "note": "Audit exploratoire avant contrôle des identifiants, dédoublonnage et purge 5-tuples; aucun modèle entraîné."
+}

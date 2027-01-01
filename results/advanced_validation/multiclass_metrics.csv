@@ -1,0 +1,2 @@
+model,accuracy,f1_macro,f1_weighted,fit_seconds
+hist_gradient,0.9662513867606719,0.5263400838653997,0.969633202225281,13.252448293

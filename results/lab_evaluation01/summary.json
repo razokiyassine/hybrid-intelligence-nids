@@ -1,0 +1,52 @@
+{
+  "scope": "authorized isolated lab; TCP only",
+  "normal_flows": 10,
+  "recon_flows": 21,
+  "metrics": [
+    {
+      "model": "rf",
+      "tn": 10,
+      "fp": 0,
+      "fn": 21,
+      "tp": 0,
+      "normal_flag_rate": 0.0,
+      "recon_flag_rate": 0.0,
+      "precision_scenario": null,
+      "f1_scenario": 0.0
+    },
+    {
+      "model": "stack_hybrid",
+      "tn": 10,
+      "fp": 0,
+      "fn": 21,
+      "tp": 0,
+      "normal_flag_rate": 0.0,
+      "recon_flag_rate": 0.0,
+      "precision_scenario": null,
+      "f1_scenario": 0.0
+    }
+  ],
+  "suricata_context": {
+    "normal_http": {
+      "flow_count": 10,
+      "raw_suricata_flagged_flows": 10,
+      "signature_events": {
+        "SURICATA TCPv4 invalid checksum": 53,
+        "ET INFO Python SimpleHTTP ServerBanner": 10
+      },
+      "model_agreement": {
+        "neither": 10
+      }
+    },
+    "controlled_recon": {
+      "flow_count": 21,
+      "raw_suricata_flagged_flows": 0,
+      "signature_events": {},
+      "model_agreement": {
+        "neither": 21
+      }
+    }
+  },
+  "ground_truth_method": "separate captures; known normal HTTP and authorized reconnaissance",
+  "limitations": "Small scenario sample. Reconnaissance does not establish compromise. No generalization claim; NetFlow equivalence remains unconfirmed."
+}
